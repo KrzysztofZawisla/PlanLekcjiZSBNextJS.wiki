@@ -1,3 +1,3 @@
-# Dokumentacja Aplikacji internetowej z planem lekcji ZSB.
+## Dokumentacja Aplikacji internetowej z planem lekcji ZSB.
 
-## Dokumentacja serwera
+### Dokumentacja serwera
